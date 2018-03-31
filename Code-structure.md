@@ -8,7 +8,7 @@ TDG_Game
    - TDG_Background
 
 
-Class info:
+# Class info: 
 TDG_EventHandler:
 - Like the name implies it catchs all user interaction with the keyboard.
    - Get player movement commands.
