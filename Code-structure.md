@@ -1,11 +1,11 @@
 A short indroduction to my code structure and class arrangement.
 
 TDG_Game
--> TDG_EventHandler
--> TDG_GUI
--> TDG_GameBoard
-   -> TDG_View
-   -> TDG_Background
+- TDG_EventHandler
+- TDG_GUI
+- TDG_GameBoard
+   - TDG_View
+   - TDG_Background
 
 
 Class info:
