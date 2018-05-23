@@ -4,7 +4,7 @@ It is split in two programs, which can be executed by using/not using "-e" as co
 - TDG_Game
   - TDG_FileHandler
   - TDG_EventHandler
-  - TDG_GUI
+  - TDG_Window
   - TDG_GameBoard
     - TDG_View
     - TDG_Background
@@ -13,6 +13,7 @@ It is split in two programs, which can be executed by using/not using "-e" as co
 - TDG_RoomEditor
   - TDG_EditorBoard
     - TDG_Mouse
+    - TDG_EditorGUI
 
 
 # Class info for TDG_Game: 
@@ -20,7 +21,7 @@ TDG_EventHandler:
    - Get window commands, like close game (esc).
    - TDG_Player uses it for catching the movement input.
 
-TDG_GUI:
+TDG_Window:
 - Contains important information about the window, renderer, fps etc.
 
 TDG_GameBoard:
@@ -49,3 +50,6 @@ TDG_EditorBoard:
 
 TDG_Mouse:
 - Handles the mouse input for the editor.
+
+TDG_EditorGUI:
+- Manages the graphical user interface elements, like the tile bar, within the editor.
